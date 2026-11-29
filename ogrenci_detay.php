@@ -38,6 +38,7 @@ if (count($dersler) > 0) {
 <head>
     <meta charset="UTF-8">
     <title><?= htmlspecialchars($ogrenci["Ad"] . " " . $ogrenci["Soyad"]) ?></title>
+    <link rel="stylesheet" href="stil.css">
     <style>
         body { font-family: Arial, sans-serif; margin: 40px; background: #f5f6fa; }
         h1 { color: #2c3e50; }
@@ -48,7 +49,7 @@ if (count($dersler) > 0) {
     </style>
 </head>
 <body>
-    <p><a href="index.php">← Öğrenci listesi</a></p>
+    <p><a class="btn btn-sec" href="index.php">← Öğrenci listesi</a></p>
     <h1><?= htmlspecialchars($ogrenci["Ad"] . " " . $ogrenci["Soyad"]) ?></h1>
     <p>
         <strong>Bölüm:</strong> <?= htmlspecialchars($ogrenci["BolumAdi"] ?? "-") ?><br>

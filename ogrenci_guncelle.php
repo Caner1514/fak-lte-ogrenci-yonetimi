@@ -59,6 +59,7 @@ $bolumler = $db->query("
 <head>
     <meta charset="UTF-8">
     <title>Öğrenci Güncelle</title>
+    <link rel="stylesheet" href="stil.css">
     <style>
         body { font-family: Arial, sans-serif; margin: 40px; background: #f5f6fa; }
         h1 { color: #2c3e50; }
@@ -70,7 +71,7 @@ $bolumler = $db->query("
     </style>
 </head>
 <body>
-    <p><a href="index.php">← Öğrenci listesi</a></p>
+   <p><a class="btn btn-sec" href="index.php">← Öğrenci listesi</a></p>
     <h1>Öğrenci Güncelle</h1>
 
     <form method="post" class="form-card">
